@@ -1,4 +1,4 @@
-# Dependence of Equilibrium Climate Sensitivity Estimates on δ¹⁸O_benthic Decomposition Methods
+# Comment on "Constraints on past CO2 and climate sensitivity from global temperature and sea level reconstructions across the Plio-Pleistocene" by Köhler and Clark
 
 **W. John Schmelz¹, Kenneth G. Miller¹, Robert E. Kopp¹, James D. Wright¹**  
 ¹ Department of Earth and Planetary Sciences, Rutgers University, 610 Taylor Road, Piscataway, New Jersey 08854  
@@ -8,7 +8,7 @@
 
 ## Overview
 
-Code and data used to reproduce analyses of equilibrium climate sensitivity using from Kohler and Clark (2026) using data from Schmelz et al. (2026) for the commentary “Dependence of Equilibrium Climate Sensitivity Estimates on δ¹⁸_benthic Decomposition Methods.”
+This repository contains the code and data for our *Comment on "Constraints on past CO₂ and climate sensitivity from global temperature and sea level reconstructions across the Plio-Pleistocene" by Köhler and Clark*. We reproduced the equilibrium climate sensitivity analyses of Köhler and Clark ([2026](https://doi.org/10.1029/2025GL120608)) and repeated them using the deep-sea temperature and barystatic sea-level reconstructions of Schmelz et al. ([2026](https://doi.org/10.22541/essoar.15001916/v1)).
 
 ## Contents
 - `00_Data/`  datasets used for this reanalysis
